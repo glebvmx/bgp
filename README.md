@@ -7,7 +7,7 @@
 
 A TCP read may end in the middle of a message or contain several messages. The decoder must tell a caller exactly how much input to retain.
 
-**Planning stage.** This repository describes a proposed library for [Qedran](https://github.com/glebvmx/rattler). It has no executable, checked protocol proofs or release.
+**Planning stage.** This repository describes a proposed library for [Qedran](https://github.com/glebvmx/qedran). It has no executable, checked protocol proofs or release.
 
 [Design](DESIGN.md) · [Roadmap](ROADMAP.md) · [Proof goals](PROOFS.md) · [RFC scope](docs/RFC.md) · [Next task](HANDOFF.md)
 
@@ -21,4 +21,4 @@ A KEEPALIVE is 16 bytes of ff followed by 00 13 04. Feed every split of that fra
 
 AnTT checks individual properties against explicit models and assumptions. The language's positioning makes no claim of full compiler correctness or verification of this design.
 
-[Apache-2.0](LICENSE) · [Brand guide](https://github.com/glebvmx/rattler/blob/main/BRAND.md)
+[Apache-2.0](LICENSE) · [Brand guide](https://github.com/glebvmx/qedran/blob/main/BRAND.md)
